@@ -23,7 +23,7 @@ function fetchWithRetry(url, retries = 3, delay = 500) {
         });
     };
 
-    attemptFetch(0);
+    attemptFetch(0);  
   });
 }
 fetchWithRetry("https://jsonplaceholder.typicode.com/users", 3, 1000)
